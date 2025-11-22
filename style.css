@@ -105,7 +105,7 @@ header .fa-bars {
     display: flex;
     align-items: center;
     min-height: 100vh;
-    background: url("image.jpeg") no-repeat;
+    background: url("Image/image.jpeg") no-repeat;
     background-size: cover;
     background-position: center; 
   
@@ -200,36 +200,40 @@ flex:1 1 40rem;
 .icons-container {
     background-color: #eee;
     display: flex;
-    flex-wrap: wrap;
-    gap:2rem;
-    padding-top: 2rem;
-    padding-bottom: 5rem;
+    justify-content: space-between;   
+    align-items: stretch;
+    gap: 2rem;
+    padding: 5rem;
+    box-sizing: border-box;
 }
 
 .icons-container .icons {
     background-color: #fff;
-    background: .1rem solid rgba(0,0,0,.1);
+    border: .1rem solid rgba(0,0,0,.1);  /* ⬅ was 'background', that’s wrong */
     padding: 2rem;
     display: flex;
     align-items: center;
-    flex: 1 1 25rem;
+
+    flex: 0 0 23%;   /* fixed width for all 4 boxes */
+    box-sizing: border-box;
 }
 
 .icons-container .icons img {
-height: 5rem;
-margin-right: 2rem;
+    height: 5rem;
+    margin-right: 2rem;
 }
 
 .icons-container .icons h3 {
-   color: #333;
-   padding-bottom: .5rem;
-   font-size: 1.5rem;
+    color: #333;
+    padding-bottom: .5rem;
+    font-size: 1.5rem;
 }
 
 .icons-container .icons span {
     color: #555;
     font-size: 1.3rem;
- }
+}
+
     
  .product .box-container {
     display: flex;
